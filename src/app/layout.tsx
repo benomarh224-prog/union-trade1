@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Timber&Door | Premium Handcrafted Tables & Doors",
+  title: "Union Trade | Premium Handcrafted Tables & Doors",
   description:
     "Discover our exquisite collection of handcrafted tables and doors. Each piece is meticulously designed to bring elegance and warmth to your home.",
   keywords: [
@@ -29,10 +29,10 @@ export const metadata: Metadata = {
     "interior doors",
   ],
   icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
+    icon: "/logo.svg",
   },
   openGraph: {
-    title: "Timber&Door | Premium Tables & Doors",
+    title: "Union Trade | Premium Tables & Doors",
     description: "Handcrafted tables and doors for the modern home. Quality that lasts generations.",
     type: "website",
   },

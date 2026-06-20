@@ -24,7 +24,7 @@ const contactInfo = [
   {
     icon: Mail,
     label: 'Email Us',
-    value: 'hello@timberanddoor.com',
+    value: 'hello@uniontrade.com',
   },
   {
     icon: Clock,

@@ -57,10 +57,10 @@ export default function Navbar() {
             className="flex items-center gap-2 hover:opacity-80 transition-opacity"
           >
             <div className="w-9 h-9 bg-primary rounded-lg flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-lg">T</span>
+              <span className="text-primary-foreground font-bold text-lg">U</span>
             </div>
             <span className="text-xl font-bold tracking-tight">
-              Timber<span className="text-muted-foreground font-light">&</span>Door
+              Union <span className="text-muted-foreground font-light">Trade</span>
             </span>
           </button>
 

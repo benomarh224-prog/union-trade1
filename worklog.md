@@ -1,7 +1,7 @@
 ---
 Task ID: 1
 Agent: Main Agent
-Task: Build full-stack furniture e-commerce website (Timber&Door)
+Task: Build full-stack furniture e-commerce website (Union Trade)
 
 Work Log:
 - Explored existing Next.js 16 project structure and dependencies
