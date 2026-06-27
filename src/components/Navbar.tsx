@@ -60,7 +60,7 @@ export default function Navbar() {
               <span className="text-primary-foreground font-bold text-lg">U</span>
             </div>
             <span className="text-xl font-bold tracking-tight">
-              Union <span className="text-muted-foreground font-light">Trade</span>
+              Unriel <span className="text-muted-foreground font-light">Trade</span>
             </span>
           </button>
 

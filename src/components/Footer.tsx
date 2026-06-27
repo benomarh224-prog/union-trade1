@@ -74,7 +74,7 @@ export default function Footer() {
               <div className="w-8 h-8 bg-primary-foreground rounded-lg flex items-center justify-center">
                 <span className="text-primary font-bold">U</span>
               </div>
-              <span className="text-lg font-bold">Union Trade</span>
+              <span className="text-lg font-bold">Unriel Trade</span>
             </div>
             <p className="text-primary-foreground/70 text-sm leading-relaxed">
               Premium handcrafted tables and doors for the modern home. Quality that lasts generations.
@@ -106,7 +106,7 @@ export default function Footer() {
         {/* Bottom */}
         <div className="py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-primary-foreground/60">
-            © {new Date().getFullYear()} Union Trade. All rights reserved.
+            © {new Date().getFullYear()} Unriel Trade. All rights reserved.
           </p>
           <Button
             variant="ghost"

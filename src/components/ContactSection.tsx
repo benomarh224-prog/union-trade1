@@ -24,7 +24,7 @@ const contactInfo = [
   {
     icon: Mail,
     label: 'Email Us',
-    value: 'hello@uniontrade.com',
+    value: 'hello@unrieltrade.com',
   },
   {
     icon: Clock,

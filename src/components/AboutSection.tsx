@@ -31,7 +31,7 @@ const testimonials = [
   {
     name: 'Sarah Mitchell',
     role: 'Interior Designer',
-    content: 'The quality of their tables is unmatched. I\'ve been specifying Union Trade for all my client projects for the past 5 years.',
+    content: 'The quality of their tables is unmatched. I\'ve been specifying Unriel Trade for all my client projects for the past 5 years.',
     rating: 5,
   },
   {
@@ -43,7 +43,7 @@ const testimonials = [
   {
     name: 'Emily Chen',
     role: 'Restaurant Owner',
-    content: 'We furnished our entire restaurant with Union Trade tables. They\'ve held up beautifully under heavy daily use for over 3 years.',
+    content: 'We furnished our entire restaurant with Unriel Trade tables. They\'ve held up beautifully under heavy daily use for over 3 years.',
     rating: 5,
   },
 ];
